@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="10" viewBox="0 0 1000 10" preserveAspectRatio="none" role="img" aria-label="divider">
+<defs><linearGradient id="comet" x1="0" x2="1">
+  <stop offset="0" stop-color="#00E5FF" stop-opacity="0"/><stop offset=".7" stop-color="#00E5FF"/><stop offset="1" stop-color="#FF6B35"/>
+</linearGradient></defs>
+<rect y="4" width="1000" height="2" rx="1" fill="#1f2a33"/>
+<rect y="3" width="240" height="4" rx="2" fill="url(#comet)">
+  <animate attributeName="x" values="-240;1000" dur="3.2s" repeatCount="indefinite"/>
+</rect>
+</svg>
