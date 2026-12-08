@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Bharath%20(Boss)&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Flutter%20%E2%80%A2%20Backend%20%E2%80%A2%20AI%20Engineering&descAlignY=60&descSize=20&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Bharath%20&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Flutter%20%E2%80%A2%20Backend%20%E2%80%A2%20AI%20Engineering&descAlignY=60&descSize=20&animation=fadeIn" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Building+full-stack+products+end+to+end;MERN+%7C+Flutter+%7C+Node.js+%7C+Socket.IO;Shipping+apps+to+the+Google+Play+Store;Pivoting+into+AI+Engineering+%F0%9F%A4%96;Founder+%40+FlareMinds+Technology" alt="Typing SVG" />
