@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 18 * * *"   # daily, 23:30 IST
   workflow_dispatch:        # run it manually once after adding this file
+  push:                     # also runs when this file is added or changed
+    branches: [main]
+    paths: [".github/workflows/3d-contrib.yml"]
 
 permissions:
   contents: write

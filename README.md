@@ -38,7 +38,7 @@ const bharath = {
   building: "FlareMinds Technology and Services",
   shipped: {
     googlePlay: ["Right Touch", "Right Touch Partner", "Tyros"],
-    web: ["MedAorticX HealthTek", "Label Aadvi", "FlareMinds", "ÉLEV"],
+    web: ["MedAorticX HealthTek", "FlareMinds", "ÉLEV"],
   },
   focus: ["AI Engineering", "LLM APIs", "LangChain", "n8n automation"],
   openTo: ["Freelance projects", "Full-time roles", "Collaborations"],
@@ -181,7 +181,6 @@ Enquiries, targets and daily reports for multi-shop tyre and wheel-alignment gar
 | Project | What it is | Stack | Link |
 |---|---|---|---|
 | **MedAorticX HealthTek** | Medical coding and healthcare RCM site | React · Vite · Three.js | [medaorticx.com](https://medaorticx.com) |
-| **Label Aadvi** | Women's ethnic wear store | Web · Razorpay | [labelaadvi.com](https://labelaadvi.com) |
 | **FlareMinds** | Web, app and digital marketing agency site | Web | [flaremindstech.com](https://flaremindstech.com) |
 | **ÉLEV** | Product page with a 240-frame scroll animation | Next.js · React · Tailwind | [Live](https://t-shirt-5i8l.onrender.com/) · [Code](https://github.com/Bharath09022002/T-shirt) · [Case study](https://my-portfoilo-mocha.vercel.app/case-study/tshirt) |
 
