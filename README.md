@@ -34,7 +34,7 @@
 const bharath = {
   role: ["Full-Stack MERN Developer", "Backend Engineer", "Flutter Developer"],
   location: "Tiruppur, Tamil Nadu 🇮🇳",
-  education: "MCA (2024–2026) · B.Sc. Computer Science",
+  education: "MCA (2024–2026) · BCA",
   building: "FlareMinds Technology and Services",
   shipped: {
     googlePlay: ["Right Touch", "Right Touch Partner", "Tyros"],
